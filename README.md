@@ -1,5 +1,5 @@
  <div align="center">
-  <img src="3HeZ.gif" width="100%" alt="Header animation" />
+  <img src="3HeZ.gif" width="100%" height ="200px" alt="Header animation" />
 </div>
 
 <h1 align="center">Game Developer | Unity & Unreal Engine</h1>
